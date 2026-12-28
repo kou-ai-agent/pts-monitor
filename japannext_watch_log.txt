@@ -3194,3 +3194,5 @@
 2026-12-29 08:10:14 JST | trigger=workflow_dispatch | type=market_movers | http=200 | NGHT,2026-12-28
 2026-12-29 08:20:29 JST | trigger=workflow_dispatch | type=top_ranking | http=200 | NGHT,2026-12-28
 2026-12-29 08:20:29 JST | trigger=workflow_dispatch | type=market_movers | http=200 | NGHT,2026-12-28
+2026-12-29 08:30:15 JST | trigger=workflow_dispatch | type=top_ranking | http=200 | NGHT,2026-12-28
+2026-12-29 08:30:15 JST | trigger=workflow_dispatch | type=market_movers | http=200 | NGHT,2026-12-28
